@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/kv202694krishna/ffi-game-booster-updates/releases/download/v1.0.0/app-release.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/kv202694krishna/ffi-game-booster-updates/releases/download/v1.6/NAXORA-1_6.apk",
   "mandatory": false,
-  "changelog": "Performance improvements, bug fixes, improved app stability and premium feature improvements."
+  "changelog": "Fixed: booster no longer starts for a game left in the background. Premium now works offline for up to 7 days after a successful check."
 }
